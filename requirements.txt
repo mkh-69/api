@@ -1,0 +1,7 @@
+django
+djangorestframework
+gunicorn
+psycopg2-binary
+drf_yasg
+drf_yasg
+python-dotenv
